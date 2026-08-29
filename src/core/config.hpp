@@ -45,7 +45,7 @@ inline constexpr auto BOOT_GRACE = std::chrono::seconds{60};
 
 // Token broker: the website mints short-lived Spotify access tokens for this
 // device. Override the endpoint at runtime with SPOTIFY_TOKEN_URL; the
-// per-device secret comes from SPOTIFY_DEVICE_TOKEN (no default).
+// credential comes from SPOTIFY_DEVICE_TOKEN as <deviceId>.<secret>.
 inline constexpr std::string_view DEFAULT_TOKEN_URL =
     "https://api.maxrosoff.com/spotify/token";
 

@@ -4,9 +4,9 @@
 
 namespace spotify {
 
-// Initialize from environment. Reads (required) SPOTIFY_DEVICE_TOKEN and
-// optional SPOTIFY_TOKEN_URL (the broker endpoint). Returns true if a device
-// token was present.
+// Initialize from environment. Reads (required) SPOTIFY_DEVICE_TOKEN as
+// <deviceId>.<secret> and optional SPOTIFY_TOKEN_URL (the broker endpoint).
+// Returns true if a device token was present.
 bool init();
 
 // True when the broker last reported that the Spotify account needs to be

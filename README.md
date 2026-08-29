@@ -45,10 +45,11 @@ sudo systemctl daemon-reload
 ```
 
 Edit `/etc/spotifydisplay.env` and set `SPOTIFY_DEVICE_TOKEN` to this device's
-secret (the value stored at SSM `/website/spotify/device-secret`). The Pi never
-holds Spotify credentials — it fetches short-lived access tokens from the token
-broker on `maxrosoff.com`. To (re)authorize the broker with a Spotify account,
-run `sudo spotify` in the website terminal. Then:
+`<deviceId>.<secret>` (its row in `website-devices`, then the value stored at
+SSM `/website/spotify/device-secret`). The Pi never holds Spotify credentials —
+it fetches short-lived access tokens from the token broker on `maxrosoff.com`.
+To (re)authorize the broker with a Spotify account, run `sudo spotify` in the
+website terminal. Then:
 
 ```bash
 make
